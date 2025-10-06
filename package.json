@@ -1,6 +1,6 @@
 {
   "name": "gauge-chart",
-  "version": "0.0.0",
+  "version": "1.0.1",
   "description": "**A library for creating nice and flexible gauge charts.**",
   "main": "dist/commonjs-bundle.js",
   "author": "",
@@ -30,19 +30,16 @@
     ]
   },
   "dependencies": {
-    "d3": "^4.13.0",
-    "d3-scale-chromatic": "^1.5.0"
+    "d3": "^7.9.0"
   },
   "devDependencies": {
     "@commitlint/cli": "^17.0.3",
     "@commitlint/config-conventional": "^17.0.3",
-    "@types/d3": "^4.13.12",
-    "@types/d3-scale-chromatic": "^1.5.1",
     "@types/jest": "^28.1.6",
     "@typescript-eslint/eslint-plugin": "^5.31.0",
     "@typescript-eslint/parser": "^5.31.0",
     "concurrently": "^7.3.0",
-    "esbuild": "^0.14.51",
+    "esbuild": "^0.25.10",
     "eslint": "^8.20.0",
     "eslint-config-prettier": "^8.5.0",
     "eslint-config-standard": "^17.0.0",
@@ -56,6 +53,6 @@
     "prettier": "2.7.1",
     "ts-jest": "^28.0.7",
     "typescript": "^4.7.4",
-    "vite": "^3.0.4"
+    "vite": "^7.1.9"
   }
 }
